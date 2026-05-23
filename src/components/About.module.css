@@ -1,0 +1,63 @@
+.section {
+  padding: 8rem 3rem;
+}
+
+.label {
+  font-size: 15px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--accent-dim);
+  margin-bottom: 3rem;
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8rem;
+  align-items: start;
+}
+
+/* ─── Text ──────────────────────────────────────── */
+.text {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: var(--white);
+}
+.text em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+/* ─── Details table ─────────────────────────────── */
+.details {
+  padding-top: 0.5rem;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 0;
+  border-bottom: 0.5px solid rgba(200, 184, 154, 0.08);
+}
+
+.rowLabel {
+  font-size: 14px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gray-subtle);
+}
+
+.rowValue {
+  font-size: 13px;
+  color: var(--gray-text);
+  letter-spacing: 0.05em;
+}
+
+/* ─── Responsive ────────────────────────────────── */
+@media (max-width: 900px) {
+  .section { padding: 5rem 1.5rem; }
+  .inner   { grid-template-columns: 1fr; gap: 3rem; }
+}

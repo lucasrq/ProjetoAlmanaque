@@ -1,0 +1,119 @@
+.section {
+  padding: 8rem 3rem;
+}
+
+.label {
+  font-size: 0.55rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--accent-dim);
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 300;
+  line-height: 1.1;
+  color: var(--white);
+  margin-bottom: 4rem;
+}
+.title em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+/* ─── Grid ─────────────────────────────────────── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 0.5px solid rgba(200, 184, 154, 0.1);
+}
+
+/* ─── Card ─────────────────────────────────────── */
+.card {
+  padding: 3rem 2.5rem;
+  border-right: 0.5px solid rgba(200, 184, 154, 0.1);
+  position: relative;
+  overflow: hidden;
+  transition: background var(--transition);
+  cursor: none;
+}
+.card:last-child {
+  border-right: none;
+}
+.card::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 0;
+  background: rgba(200, 184, 154, 0.04);
+  transition: height 0.4s ease;
+}
+.card:hover::before {
+  height: 100%;
+}
+
+.number {
+  font-size: 0.55rem;
+  letter-spacing: 0.2em;
+  color: var(--accent-dim);
+  margin-bottom: 2rem;
+}
+
+.accent {
+  width: 2px;
+  height: 36px;
+  background: var(--accent);
+  margin-bottom: 2rem;
+  transition: height 0.3s ease;
+}
+.card:hover .accent {
+  height: 52px;
+}
+
+.cardTitle {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  font-weight: 300;
+  color: var(--white);
+  margin-bottom: 1.2rem;
+  line-height: 1.2;
+}
+
+.description {
+  font-size: 0.65rem;
+  line-height: 2;
+  color: var(--gray-text);
+  letter-spacing: 0.05em;
+}
+
+/* ─── Tags ─────────────────────────────────────── */
+.tags {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag {
+  font-size: 0.55rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.7rem;
+  border: 0.5px solid rgba(200, 184, 154, 0.2);
+  color: var(--accent-dim);
+}
+
+/* ─── Responsive ───────────────────────────────── */
+@media (max-width: 900px) {
+  .section { padding: 5rem 1.5rem; }
+  .grid    { grid-template-columns: 1fr; }
+  .card    {
+    border-right: none;
+    border-bottom: 0.5px solid rgba(200, 184, 154, 0.1);
+  }
+  .card:last-child { border-bottom: none; }
+}

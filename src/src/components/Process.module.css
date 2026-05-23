@@ -1,0 +1,67 @@
+.section {
+  padding: 8rem 3rem;
+  background: var(--gray-dark);
+}
+
+.label {
+  font-size: 0.55rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--accent-dim);
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 300;
+  line-height: 1.1;
+  color: var(--white);
+  margin-bottom: 4rem;
+}
+.title em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+/* ─── Steps grid ────────────────────────────────── */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-left: 0.5px solid rgba(200, 184, 154, 0.1);
+}
+
+.step {
+  padding: 2.5rem 2rem;
+  border-right: 0.5px solid rgba(200, 184, 154, 0.1);
+}
+
+.num {
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  font-weight: 300;
+  color: rgba(200, 184, 154, 0.15);
+  line-height: 1;
+  margin-bottom: 1.5rem;
+}
+
+.stepTitle {
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.8rem;
+}
+
+.description {
+  font-size: 0.62rem;
+  color: var(--gray-text);
+  line-height: 2;
+  letter-spacing: 0.04em;
+}
+
+/* ─── Responsive ────────────────────────────────── */
+@media (max-width: 900px) {
+  .section { padding: 5rem 1.5rem; }
+  .steps   { grid-template-columns: 1fr 1fr; }
+}
